@@ -1,6 +1,6 @@
 cask "multisub" do
-  version "1.2.0"
-  sha256 "707f1ec5c752d04cd868546b5ae87b4a7d815876fd29000661b9ab2a39c9120e"
+  version "1.2.1"
+  sha256 "bd98ac0184019950e5f329e2862e33c80ba37542528b4c528785168a41d746c1"
 
   url "https://github.com/ncchen99/Multisub/releases/download/v#{version}/MultiSub-#{version}.dmg"
   name "MultiSub"
